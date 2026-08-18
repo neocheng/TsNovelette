@@ -81,6 +81,7 @@ class RemoteDataSource @Inject constructor(
         enabledSites.forEach { siteEntity ->
             launch(Dispatchers.IO) {
                 val start = System.currentTimeMillis()
+
                 try {
                     var sUrl = siteEntity.searchUrl
                     if (isAuthorSearch) sUrl = sUrl.replace("articlename", "author").replace("keyword", "author")

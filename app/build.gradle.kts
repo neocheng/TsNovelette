@@ -1,3 +1,7 @@
+import com.android.build.gradle.internal.api.BaseVariantOutputImpl
+import java.text.SimpleDateFormat
+import java.util.Date
+
 plugins {
     alias(libs.plugins.android.application)
     alias(libs.plugins.kotlin.android)
@@ -16,7 +20,7 @@ android {
         //noinspection OldTargetApi
         targetSdk = 36
         versionCode = 1
-        versionName = "1.0"
+        versionName = "1.0.0"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
@@ -41,6 +45,21 @@ android {
     buildFeatures {
         compose = true
         buildConfig = true
+    }
+
+    val date = SimpleDateFormat("yyyyMMdd").format(Date())
+    val projectName = "TsNovelette"
+    base {
+        archivesName.set("${projectName}_${date}_v${defaultConfig.versionName}")
+    }
+
+    applicationVariants.all {
+        val variant = this
+        variant.outputs.all {
+            val output = this as BaseVariantOutputImpl
+            val baseName = "${projectName}_${date}_v${variant.versionName}"
+            output.outputFileName = "$baseName.apk"
+        }
     }
 }
 

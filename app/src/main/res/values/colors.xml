@@ -8,7 +8,13 @@
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
 
-    <!-- 新版小說風格配色 -->
-    <color name="ic_launcher_background">#263238</color>
+    <!-- 星閱專屬配色 -->
+    <color name="star_dark">#1A237E</color>
+    <color name="star_light">#3949AB</color>
+    <color name="star_gold">#FFD700</color>
+    <color name="star_white">#F5F5F5</color>
+
+    <!-- 桌面圖示底色 -->
+    <color name="ic_launcher_background">#1A237E</color>
     <color name="bookmark_gold">#FFC107</color>
 </resources>
