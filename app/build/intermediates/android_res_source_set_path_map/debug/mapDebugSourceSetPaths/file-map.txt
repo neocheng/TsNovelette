@@ -1,0 +1,8 @@
+tw.com.ts.tsnovelette.app-pngs-0 /Users/shuyuancheng/Project/TsNovelette/app/build/generated/res/pngs/debug
+tw.com.ts.tsnovelette.app-updated_navigation_xml-1 /Users/shuyuancheng/Project/TsNovelette/app/build/generated/updated_navigation_xml/debug
+tw.com.ts.tsnovelette.app-packageDebugResources-2 /Users/shuyuancheng/Project/TsNovelette/app/build/intermediates/incremental/debug/packageDebugResources/merged.dir
+tw.com.ts.tsnovelette.app-packageDebugResources-3 /Users/shuyuancheng/Project/TsNovelette/app/build/intermediates/incremental/debug/packageDebugResources/stripped.dir
+tw.com.ts.tsnovelette.app-debug-4 /Users/shuyuancheng/Project/TsNovelette/app/build/intermediates/merged_res/debug/mergeDebugResources
+tw.com.ts.tsnovelette.app-debug-5 /Users/shuyuancheng/Project/TsNovelette/app/src/debug/res
+tw.com.ts.tsnovelette.app-main-6 /Users/shuyuancheng/Project/TsNovelette/app/src/main/res
+gradleHome-0 /Users/shuyuancheng/.gradle

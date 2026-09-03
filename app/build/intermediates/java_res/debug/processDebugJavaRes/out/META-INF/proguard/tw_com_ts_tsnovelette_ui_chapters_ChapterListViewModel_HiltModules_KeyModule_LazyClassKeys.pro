@@ -1,0 +1,1 @@
+-keep,allowobfuscation,allowshrinking class tw.com.ts.tsnovelette.ui.chapters.ChapterListViewModel

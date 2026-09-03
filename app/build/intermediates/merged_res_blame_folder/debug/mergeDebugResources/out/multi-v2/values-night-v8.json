@@ -1,0 +1,20 @@
+{
+    "logs": [
+        {
+            "outputFile": "tw.com.ts.tsnovelette.app-mergeDebugResources-56:/values-night-v8/values-night-v8.xml",
+            "map": [
+                {
+                    "source": "/Users/shuyuancheng/.gradle/caches/9.5.0/transforms/619f0f7a58e2befb7998896295433893/transformed/core-splashscreen-1.2.0/res/values-night-v8/values-night-v8.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endLines": "4",
+                        "endColumns": "12",
+                        "endOffsets": "195"
+                    }
+                }
+            ]
+        }
+    ]
+}

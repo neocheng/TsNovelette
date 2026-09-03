@@ -61,7 +61,10 @@ fun LibraryScreen(
                 verticalArrangement = Arrangement.spacedBy(8.dp),
                 modifier = Modifier.fillMaxSize()
             ) {
-                items(displayList) { novel ->
+                items(
+                    items = displayList,
+                    key = { novel -> novel.url }
+                ) { novel ->
                     NovelItem(
                         novel = novel,
                         onClick = { onNovelClick(novel) },

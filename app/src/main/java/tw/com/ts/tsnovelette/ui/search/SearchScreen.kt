@@ -95,7 +95,10 @@ fun SearchScreen(
                     verticalArrangement = Arrangement.spacedBy(8.dp),
                     modifier = Modifier.fillMaxSize()
                 ) {
-                    items(state.novels) { novel ->
+                    items(
+                        items = state.novels,
+                        key = { novel -> novel.url }
+                    ) { novel ->
                         NovelItem(
                             novel = novel,
                             onClick = { onNovelClick(novel) },
